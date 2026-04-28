@@ -1,0 +1,18 @@
+{
+  "name": "adahi-subscriber",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Polls adhahi.dz wilaya quotas and emails when wilaya 24 becomes available",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.14"
+  }
+}
