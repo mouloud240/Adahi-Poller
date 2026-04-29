@@ -1,0 +1,7 @@
+services:
+  subscriber:
+    build: .
+    image: adahi-subscriber
+    container_name: adahi-subscriber
+    restart: unless-stopped
+    env_file: .env
